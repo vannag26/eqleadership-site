@@ -174,3 +174,6 @@ p{margin:0 0 1em}
 @media (max-width:760px){.mcta{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;transform:translateY(140%);transition:transform .25s ease}.mcta.show{transform:none}.mcta .btn{width:100%}body{padding-bottom:0}}
 .nav .short{display:none}
 @media (max-width:520px){.nav .long{display:none}.nav .short{display:inline}.nav .btn{padding:10px 16px;font-size:.9rem}.hero .btn-row .btn{width:100%}}
+.seat-price{font-family:var(--serif);font-size:1.6em;font-weight:600;color:var(--linen);letter-spacing:-.01em}
+.btn-reserve{background:var(--clay-d)}
+.btn-reserve:hover{background:#8E4E39}
