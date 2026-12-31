@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>EQ Leadership Institute | Emotionally intelligent leadership</title>
 <meta name="description" content="Lead with clarity, trust and humanity, especially under pressure. Take the free 5-minute EQ Leadership Self-Check and see your results right away.">
@@ -30,6 +31,7 @@
 <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="img/hero.webp" imagesrcset="img/hero-900.webp 900w, img/hero.webp 1680w" imagesizes="100vw">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/cinematic.css">
 <!--
   ANALYTICS PLACEHOLDER: nothing loads until Vanna picks a free option and adds her own ID
   (Cloudflare Web Analytics or GA4, same pattern as vdgmanagement.com).
@@ -79,6 +81,7 @@
       <li>Free</li><li>About 5 minutes</li><li>Results on screen</li><li>No account needed</li>
     </ul>
   </div>
+<span class="hero-scroll" aria-hidden="true"></span>
 </section>
 
 <!-- 2. VIDEO -->
@@ -91,11 +94,11 @@
     </div>
     <div>
       <div class="video-frame" id="vframe">
-        <video id="promo" preload="none" playsinline muted controls poster="media/eq-commercial-poster.jpg" width="1280" height="720" aria-label="EQ Leadership Institute short film (on-screen text, music only)">
+        <video id="promo" preload="none" playsinline muted controls poster="media/eq-commercial-poster.webp" width="1280" height="720" aria-label="EQ Leadership Institute short film (on-screen text, music only)">
           <source src="media/eq-commercial.mp4" type="video/mp4">
           Your browser does not support embedded video.
         </video>
-        <button class="play" type="button" id="playbtn" data-cta="video-play" aria-label="Play the EQ Leadership Institute film">
+        <button class="play" type="button" id="playbtn" data-cta="video-play" aria-label="Play film: EQ Leadership Institute short film">
           <span class="icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff"/></svg></span>
           <span>Play film</span>
         </button>
@@ -122,7 +125,7 @@
         </ul>
       </div>
       <div class="photo">
-        <picture><source type="image/webp" srcset="img/walk-900.webp 900w, img/walk.webp 1680w" sizes="(max-width:860px) 100vw, 50vw"><img src="img/walk.jpg" width="1680" height="944" loading="lazy" alt="Two executives in tailored suits walking and talking down a bright office corridor"></picture>
+        <picture><source type="image/webp" srcset="img/walk-900.webp 900w, img/walk.webp 1680w" sizes="(max-width:860px) 100vw, 50vw"><img src="img/walk.jpg" width="1680" height="944" loading="lazy" alt="A senior leader listening attentively across a table while a colleague speaks openly"></picture>
       </div>
     </div>
     <div class="cta-band"><p>Curious where you stand today?</p><a class="btn btn-clay" href="#self-check" data-cta="why-check">Take the free self-check</a></div>
@@ -215,7 +218,7 @@
         <p class="lead">The Human + AI Leadership Lab is open for founding seats. Explore paid assessment options below, or join the waitlist for coaching, workshops and industry-specific programs in development.</p>
       </div>
       <div class="photo">
-        <picture><source type="image/webp" srcset="img/room-900.webp 900w, img/room.webp 1680w" sizes="(max-width:860px) 100vw, 50vw"><img src="img/room.jpg" width="1680" height="944" loading="lazy" alt="A sunlit training room with wooden chairs arranged in a circle"></picture>
+        <picture><source type="image/webp" srcset="img/room-900.webp 900w, img/room.webp 1680w" sizes="(max-width:860px) 100vw, 50vw"><img src="img/room.jpg" width="1680" height="944" loading="lazy" alt="A diverse circle of leaders seated facing each other, listening as one leader speaks"></picture>
       </div>
     </div>
     <div class="prog">
@@ -303,7 +306,7 @@
       <div class="btn-row" style="margin-top:28px"><a class="btn btn-clay" href="#self-check" data-cta="who-check">Take the free self-check</a></div>
     </div>
     <div class="photo">
-      <picture><source type="image/webp" srcset="img/workshop-900.webp 900w, img/workshop.webp 1680w" sizes="(max-width:860px) 100vw, 50vw"><img src="img/workshop.jpg" width="1680" height="944" loading="lazy" alt="Executives in business attire around a table in a leadership workshop"></picture>
+      <picture><source type="image/webp" srcset="img/workshop-900.webp 900w, img/workshop.webp 1680w" sizes="(max-width:860px) 100vw, 50vw"><img src="img/workshop.jpg" width="1680" height="944" loading="lazy" alt="Leaders in a workshop practicing a conversation in pairs, with a facilitator listening in"></picture>
     </div>
   </div>
 </section>
@@ -486,6 +489,20 @@
     new IntersectionObserver(function(es){hv=es[0].isIntersecting;upd();}).observe(hero);
     new IntersectionObserver(function(es){cv=es[0].isIntersecting;upd();},{threshold:0.05}).observe(chk);
   }
+})();
+</script>
+<script>
+/* Cinematic scroll reveal (RAZ-279). Respects prefers-reduced-motion; content stays visible without JS. */
+(function(){
+  var rm=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(rm||!('IntersectionObserver' in window))return;
+  var els=[].slice.call(document.querySelectorAll('main .section .split > div, main .section .center, main .cards > .card, main .prog > .card, main .faq details, main .cta-band, main .video-frame, main .check'));
+  if(!els.length)return;
+  document.documentElement.classList.add('cine');
+  els.forEach(function(e){e.classList.add('rv');var i=[].slice.call(e.parentNode.children).indexOf(e);if(i>0&&i<4)e.style.setProperty('--d',(i*0.12)+'s');});
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{rootMargin:'0px 0px -8% 0px',threshold:0.08});
+  els.forEach(function(e){io.observe(e);});
+  setTimeout(function(){els.forEach(function(e){e.classList.add('in');});},4000);
 })();
 </script>
 </body>
