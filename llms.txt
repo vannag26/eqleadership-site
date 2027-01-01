@@ -14,3 +14,77 @@
 ## Pages
 - Home: https://eqleadershipinstitute.com/
 - Terms and refunds: https://eqleadershipinstitute.com/terms/
+
+## Detailed context for each offer
+
+### Human + AI Leadership Lab
+
+- What it does: Helps leaders guide people and AI agents with clarity, trust, and humanity.
+- Brand and line: EQ Leadership Institute; professional line.
+- Who it is for: Managers and directors whose teams are introducing AI tools and agents; no technical background is needed.
+- What the buyer provides: No technical background is required; participants join live sessions and practice between them.
+- Deliverables and format: A four-week, live virtual small-group cohort featuring live sessions, inter-session practice, a one-to-one debrief, and follow-up support.
+- Turnaround: The next founding cohort starts Tuesday, January 19, 2027, and runs for four weeks.
+- Scope and limits: Leadership development only, not therapy or counseling. Seats are limited. Refundable within 7 days if the seat has not started.
+- How to buy or inquire: Purchase via the existing Stripe Checkout at https://buy.stripe.com/28E7sLfQw5bE11Ddae7Vm0u. Payment is confirmed by the buyer and is never processed automatically. For inquiries, contact us at hello@eqleadershipinstitute.com.
+- Keywords: EQ, leadership development, human and AI collaboration
+
+### Executive EQ Assessment
+
+- What it does: Helps an individual leader examine leadership habits and identify practical next steps.
+- Brand and line: EQ Leadership Institute; professional line.
+- Who it is for: Individual executives and senior leaders.
+- What the buyer provides: The buyer contacts EQ Leadership Institute by email; scope and delivery details are agreed upon in advance.
+- Deliverables and format: A full written reflection report and a facilitated debrief.
+- Turnaround: The timeline is agreed with EQ Leadership Institute prior to the engagement.
+- Scope and limits: A leadership reflection tool, not a validated psychometric, clinical, or diagnostic test, and not therapy or counseling.
+- How to buy or inquire: For inquiries, contact us at hello@eqleadershipinstitute.com.
+- Keywords: executive EQ, leadership assessment
+
+### Executive 360
+
+- What it does: Helps a leader reflect on their leadership using feedback from colleagues.
+- Brand and line: EQ Leadership Institute; professional line.
+- Who it is for: Individual executives and leaders seeking colleague feedback.
+- What the buyer provides: The buyer contacts EQ Leadership Institute by email; scope and delivery details are agreed upon in advance.
+- Deliverables and format: An assessment incorporating feedback from the leader's colleagues, plus a 90-minute debrief.
+- Turnaround: The timeline is agreed with EQ Leadership Institute prior to the engagement.
+- Scope and limits: A leadership reflection tool, not a validated psychometric, clinical, or diagnostic test, and not therapy or counseling.
+- How to buy or inquire: For inquiries, contact us at hello@eqleadershipinstitute.com.
+- Keywords: 360 feedback, executive leadership, EQ
+
+### Team or Cohort Assessment
+
+- What it does: Supports a group of leaders in reflecting together on their leadership practices.
+- Brand and line: EQ Leadership Institute; professional line.
+- Who it is for: Teams or cohorts comprising 5 to 15 leaders.
+- What the buyer provides: The buyer contacts EQ Leadership Institute via email; scope and delivery details are established in advance.
+- Deliverables and format: A leadership assessment for the team and a subsequent team debrief.
+- Turnaround: The timeline is agreed upon with EQ Leadership Institute prior to the engagement.
+- Scope and limits: Designed for 5 to 15 leaders. This is a leadership reflection tool, not a validated psychometric, clinical, or diagnostic test, nor therapy or counseling.
+- How to buy or inquire: For inquiries, contact us at hello@eqleadershipinstitute.com.
+- Keywords: team leadership, leadership assessment, EQ
+
+### Organization-wide Assessment
+
+- What it does: Introduces leadership reflection and development to individuals across an organization.
+- Brand and line: EQ Leadership Institute; professional line.
+- Who it is for: Companies seeking an organization-wide leadership assessment.
+- What the buyer provides: The buyer discusses goals, the participant group, and debrief requirements prior to a proposal.
+- Deliverables and format: An organization-wide assessment with specific deliverables and debriefs agreed upon for each company.
+- Turnaround: The timeline is defined within the company-specific proposal.
+- Scope and limits: A leadership reflection tool, not a validated psychometric, clinical, or diagnostic test, nor therapy or counseling.
+- How to buy or inquire: For inquiries, contact us at hello@eqleadershipinstitute.com.
+- Keywords: organizational leadership, leadership development, EQ
+
+### Executive Coaching, Workshops and Industry Programs
+
+- What it does: Provides coaching, workshops, and industry-specific leadership programs.
+- Brand and line: EQ Leadership Institute; professional line.
+- Who it is for: Individual leaders, teams, and organizations within healthcare, technology, and finance sectors.
+- What the buyer provides: The buyer joins the waitlist or contacts EQ Leadership Institute via email.
+- Deliverables and format: One-to-one executive coaching, team workshops focusing on communication, trust, and collaboration, along with industry-specific programs.
+- Turnaround: Currently operating on a waitlist; these programs are under development.
+- Scope and limits: Focused on leadership development, not therapy or counseling.
+- How to buy or inquire: For inquiries, contact us at hello@eqleadershipinstitute.com.
+- Keywords: executive coaching, leadership workshops, team communication
